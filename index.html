@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Holi | Stunning 3D Wishes</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts: Outfit for modern feel, Playfair Display for festive headings -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Interactive Background Layers -->
+    <div class="bg-container" id="bgContainer">
+        <div class="bg-blob pink"></div>
+        <div class="bg-blob yellow"></div>
+        <div class="bg-blob blue"></div>
+        <div class="bg-blob green"></div>
+    </div>
+
+    <!-- Canvas for Color Splashes/Particles -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Main 3D Card Container -->
+    <main class="scene">
+        <div class="card" id="holiCard">
+            <div class="card-glow"></div>
+            <div class="card-content">
+                <h1 class="holi-title">
+                    <span class="word">Happy</span>
+                    <span class="word">Holi</span>
+                </h1>
+                <p class="holi-message">Celebrate the colors of life!</p>
+
+                <div class="dynamic-wishes-container">
+                    <p id="dynamicWish" class="dynamic-wish">Wishing you a colorful and joyful Holi!</p>
+                </div>
+
+                <div class="actions">
+                    <button id="spreadBtn" class="btn">Spread the Colors</button>
+                </div>
+            </div>
+
+            <!-- 3D Floating Decorations -->
+            <div class="decoration tube-1"></div>
+            <div class="decoration tube-2"></div>
+            <div class="decoration splash-1"></div>
+        </div>
+    </main>
+
+    <!-- Footer Status -->
+    <div class="interaction-hint">Click anywhere to splash colors!</div>
+
+    <!-- Personalized Footer -->
+    <footer class="footer">
+        <p>Created by <span class="author">Rikku</span> | Happy Holi 2026</p>
+    </footer>
+
+    <!-- Background Music (Muted by default to follow browser policies) -->
+    <audio id="bgMusic" loop>
+        <source src="https://assets.mixkit.co/music/preview/mixkit-celebration-606.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
